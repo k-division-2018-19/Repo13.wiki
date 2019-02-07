@@ -1,11 +1,11 @@
-## ENGINEERING EXPLORATION COURSE PROJECT
-### Team Number-13
-### Members:-
+# ENGINEERING EXPLORATION COURSE PROJECT
+## Team Number-13
+## Members:-
 1. Shivtej Narake
 2. Nandan Bhandage
 3. Pramod Bhat
 4. Shriyas kerrimane
-### Need Statement:-
+## Need Statement:-
 A new shopping mall which has opened in hubballi is interested to have an innovative interactive robotic game in their gaming center. Though claw machine was mentioned by the client as an example,she is not very keen on that machine.
 ### Introduction
 The gaming machine was invented by Charles Fey, a Californian mechanic, in 1895.
@@ -36,6 +36,10 @@ Gaming Machines have far more than two possible outcomes. There are often
 many millions of possible outcomes of a game. The chances of getting
 any particular prize outcome can vary markedly for each game. In addition, not
 all machines or games have the same number of possible outcomes.
+## Existing Solutions:
+### Claw Machine
+![](https://hackster.imgix.net/uploads/attachments/492266/f2f92gyjh6j8pyk_fhaRwpYTrf.png%3Fauto%3Dcompress%252Cformat?auto=compress%2Cformat&w=900&h=675&fit=min)
+
 
 
 
