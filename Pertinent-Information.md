@@ -44,6 +44,7 @@ A claw vending machine consists of prizes, usually plush toys or alternatives su
 At the end of the play time (or earlier if the player presses a trigger button on the joystick), the claw descends and makes an attempt to grip. After making the gripping attempt, the claw then moves over an opening in the corner of the case and releases its contents. If the player is successful, then the prize the claw is holding is dropped into the opening and dispensed through a chute into a hatch for collection.
 ### 2.  Interactive LED table:
 ![](https://hackster.imgix.net/uploads/attachments/341676/20170822_012800_iwgpFxyWBr.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
+This cheap interactive table that uses Bluetooth, physical controls and a LED matrix from a simple 7€ IKEA table. This table is able to display an audio spectrum visualizer, some games and animations.
 
 
 
