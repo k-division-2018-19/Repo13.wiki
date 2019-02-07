@@ -36,7 +36,7 @@
 
 |Goals| Affordability | Entertainment Based       |  Portable |Safety  |   Score       |
 |-----|--------|---------------------------|-------------|------------|----------------|
-| **Affordability** |      ****    |   0     |            |            ||
+| **Affordability** |      ****    |   0     |         0   |    0        |0|
 |**Entertainment Based**    |   1       |    ****     |        1    |     1     |3|
-| **Portable**     |          |   0      |      ****   |           ||
-|**Safety**|     |0| |****||   
+| **Portable**     |     1     |   0      |      ****   |      0     |1|
+|**Safety**|  1   |0| 1|****|2|   
