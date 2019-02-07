@@ -63,8 +63,8 @@ Being a shooting game, the player must shoot the opponent(s), however the enemie
 
 |Sr.No|Components|Mechanisms|Links|
 |------|---------|-----------|-----|
-|1|Arduino Wi-Fi adapter(Electronic)|Arduino:-The Arduino board is a microcontroller Wi-Fi - Adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires|https://www.instructables.com/id/PiTank-A-web-controlled-tank-with-real-time-video-/|
-|2||||
+|1|Arduino Wi-Fi adapter(Electronic)|Arduino:-The Arduino board is a microcontroller Wi-Fi - Adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires|https://www.instructables.com|
+|2|Motors, Chassis(Mechanical)|Motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy Chassis: The outer structural framework of a piece of audio, radio, or computer equipment|https://www.instructables.com|
 |3||||
 |4||||
 |5||||
