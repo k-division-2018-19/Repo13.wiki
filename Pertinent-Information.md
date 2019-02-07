@@ -69,6 +69,11 @@ Being a shooting game, the player must shoot the opponent(s), however the enemie
 |4|Servomotor(Mechanical)|A servo motor is an electrical device which can push or rotate an object with great precision|https://www.create.arduino.cc|
 |5|Circuit Board(Electronic)|The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer|https://www.instructables.com|
 |6|180 rotation micro servo's|Servo motor is controlled by PWM (Pulse with Modulation) which is provided by the control wires.|https://www.create.arduino.cc|
+### References:
+1. http://www.gamingta.com
+2. https://www.create.arduino.cc
+3. https://en.wikipedia.org
+4. https://www.instructables.com
 
 
 
