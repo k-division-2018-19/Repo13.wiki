@@ -59,6 +59,17 @@ Being a shooting game, the player must shoot the opponent(s), however the enemie
 -Combo shots - Shooting your opponent in quick sucession.
 -Head shot - A skill shot, heavy damage
 -Environmental Damage - Shot something like a oil drum or car, that is near your opponent.
+### Components Used:
+
+|Sr.No|Components|Mechanisms|Links|
+|------|---------|-----------|-----|
+|1|Arduino Wi-Fi adapter(Electronic)|Arduino:-The Arduino board is a microcontroller Wi-Fi - Adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires|https://www.instructables.com/id/PiTank-A-web-controlled-tank-with-real-time-video-/|
+|2||||
+|3||||
+|4||||
+|5||||
+|6||||
+
 
 
 
