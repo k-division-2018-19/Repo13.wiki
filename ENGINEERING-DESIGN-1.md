@@ -1,3 +1,5 @@
+## Questions
+
 |S.No.   | QUESTIONS                     | ANSWERS                                     |CATEGORY|
 |--------|----------------------------------|------------------------------------------------|------------------------|
 |1|How will the machine be used?(Entertainment/Learning)|The machine should be entertainment based|Objective|
@@ -8,10 +10,10 @@
 |6|What should  be the maximum weight of the Gaming Machine?|   Atmost 3Kg      |Constraint|
 |7|What should be the shape of the machine?|  It should be a cuboidal  machine    |Constraint|
 |8|What is the size of the machine| It should be 2 feet tall|Constraint|
-|9|What is the time duration for one attempt?| Maximum limit given for 1 attempt is 30 sec|Function|
-|10|What should activate the machine?| Input in the form of coins|Function|
-|11|What should be the prize after winning the game?|The machine should dispense chocolate after winning the game|function   |
-|12||||
+|9|In what time do you want the machine to be completed?|Atmost 3 months|Constraint|
+|10|What is the time duration for one attempt?| Maximum limit given for 1 attempt is 30 sec|Function|
+|11|What should activate the machine?| Input in the form of coins|Function|
+|12|What should be the prize after winning the game?|The machine should dispense chocolate after winning the game|function   |
 
 
 
@@ -32,7 +34,8 @@
 
 
 
-### Pair-wise Comparison Chart(PCC)
+
+## Pair-wise Comparison Chart(PCC)
 
 |Goals| Affordability | Entertainment Based       |  Portable |Safety  |   Score       |
 |-----|--------|---------------------------|-------------|------------|----------------|
