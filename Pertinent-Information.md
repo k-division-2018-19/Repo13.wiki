@@ -37,12 +37,13 @@ many millions of possible outcomes of a game. The chances of getting
 any particular prize outcome can vary markedly for each game. In addition, not
 all machines or games have the same number of possible outcomes.
 ## Existing Solutions:
-### Claw Machine
+### 1. Claw Machine
 ![](https://hackster.imgix.net/uploads/attachments/492266/f2f92gyjh6j8pyk_fhaRwpYTrf.png%3Fauto%3Dcompress%252Cformat?auto=compress%2Cformat&w=900&h=675&fit=min)
 A claw vending machine consists of prizes, usually plush toys or alternatives such as jewelry, capsuled toys, hats, balls, dolls, shirts, candy and devices. More expensive prizes are sometimes placed in a plastic bag so the toy is harder to pick up. The player inserts money or tokens into the machine, which then allows the player to manipulate a joystick that controls the claw for a variable amount of time, (controlled by the operator) usually 30 seconds, and rarely, even a minute. The player is able to move the claw back, forth, and sideways. Some machines allow the user to move the claw after it has partially descended.
 
 At the end of the play time (or earlier if the player presses a trigger button on the joystick), the claw descends and makes an attempt to grip. After making the gripping attempt, the claw then moves over an opening in the corner of the case and releases its contents. If the player is successful, then the prize the claw is holding is dropped into the opening and dispensed through a chute into a hatch for collection.
-
+###2.  Interactive LED table:
+![](https://hackster.imgix.net/uploads/attachments/341676/20170822_012800_iwgpFxyWBr.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
 
 
 
