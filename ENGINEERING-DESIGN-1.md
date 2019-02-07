@@ -13,7 +13,7 @@
 |9|In what time do you want the machine to be completed?|Atmost 3 months|Constraint|
 |10|What is the time duration for one attempt?| Maximum limit given for 1 attempt is 30 sec|Function|
 |11|What should activate the machine?| Input in the form of coins|Function|
-|12|What should be the prize after winning the game?|The machine should dispense chocolate after winning the game|function   |
+|12|What should be the prize after winning the game?|The machine should dispense chocolate after winning the game|Function   |
 
 
 
