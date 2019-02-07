@@ -8,5 +8,34 @@
 ### Need Statement:-
 A new shopping mall which has opened in hubballi is interested to have an innovative interactive robotic game in their gaming center. Though claw machine was mentioned by the client as an example,she is not very keen on that machine.
 ### Introduction
+The gaming machine was invented by Charles Fey, a Californian mechanic, in 1895.
+This spinning reel machine was the forerunner of all modern gaming machines.
+The rst machine was a wholly mechanical device operated by means of levers
+and gears. Versions of this ‘slot machine’ began appearing in Australia in the
+early 1900s.
+It was not until 1956 that the machines were recognised (and regulated) by the
+legislature for the rst time (in NSW, for the exclusive use of the New South
+Wales clubs).
+In 1978, the rst spinning reel gaming machine to use microprocessor technology
+was produced in Australia giving rise to a signicant export industry which was
+established alongside an already strong manufacturing base situated
+predominantly in Sydney.
+People who play gaming machines to increase their income are either misinformed
+about the nature of the machines or just plain foolish. Gaming machines are not
+designed to enable people to supplement their incomes.
+Gaming machines are designed as recreational amusement devices on which people
+can spend money.
+Players are not forced to play machines nor are machines designed to be addictive.
+They are designed to be entertaining and attractive.
+To play a gaming machine is to play a game of chance.
+Tossing a coin involves chance - there are two outcomes each with an equal
+chance of occurring (that is, ‘Heads” or ‘Tails’). In the language of chance, we
+say that the chance of ‘Heads’ is one in two (1:2), or 0.5, or 50% - they all mean
+the same thing.
+Gaming Machines have far more than two possible outcomes. There are often
+many millions of possible outcomes of a game. The chances of getting
+any particular prize outcome can vary markedly for each game. In addition, not
+all machines or games have the same number of possible outcomes.
+
 
 
