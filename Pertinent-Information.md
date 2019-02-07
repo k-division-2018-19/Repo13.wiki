@@ -44,7 +44,21 @@ A claw vending machine consists of prizes, usually plush toys or alternatives su
 At the end of the play time (or earlier if the player presses a trigger button on the joystick), the claw descends and makes an attempt to grip. After making the gripping attempt, the claw then moves over an opening in the corner of the case and releases its contents. If the player is successful, then the prize the claw is holding is dropped into the opening and dispensed through a chute into a hatch for collection.
 ### 2.  Interactive LED table:
 ![](https://hackster.imgix.net/uploads/attachments/341676/20170822_012800_iwgpFxyWBr.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
-This cheap interactive table that uses Bluetooth, physical controls and a LED matrix from a simple 7€ IKEA table. This table is able to display an audio spectrum visualizer, some games and animations.
+
+This cheap interactive table that uses Bluetooth, physical controls and a LED matrix from a simple 7€ IKEA table. This table is able to display an audio spectrum visualizer, some games and animations. The game played on it is tetris. It is screen touch digital board and can be made using arduino.
+### 3. Shooting Machine:
+![](https://image.made-in-china.com/202f0j00IZMQmKLqCYRi/Batman-Shooting-Electronic-Video-Games-Machine-for-Game-Center-Mall.jpg)
+
+
+Sega brings a new twist to the gun fighting genre. Being that of total control, due to the 2 control pedals on the base of the control panel. This allows the player to move around the arena, instead of being forced into a computer generated route.
+
+One pedal moves the player left the other one right. This requires the player to think on his feet in both head to head or the solo story mode.
+
+Being a shooting game, the player must shoot the opponent(s), however the enemies are not killed with one shot, they also have life bars. Each player has a life bar, which can be decreased by the following conditions:
+-Single Shot - Minimum damage
+-Combo shots - Shooting your opponent in quick sucession.
+-Head shot - A skill shot, heavy damage
+-Environmental Damage - Shot something like a oil drum or car, that is near your opponent.
 
 
 
