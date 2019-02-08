@@ -44,7 +44,7 @@
 
 ### Problem Definition Version 1.1
 
- Build a entertainment based game machine which is portable ,safe for use of children of ages 8-15 and Cost efficient for a  gaming center in mall.
+ Build a entertainment based game machine which is portable ,safe for use of children of ages 6-15 and Cost efficient for a  gaming center in mall.
 
 ### List Of Constraints
 1. Atmost expenditure is 4000 Rs.
@@ -54,7 +54,7 @@
 
 ### Problem Definition Version 1.2
 
-Build a entertainment based game machine which is portable ,safe for use of children of ages 8-15 and Cost efficient for a  gaming center in mall.The machine should be built 
+Build a entertainment based game machine which is portable ,safe for use of children of ages 6-15 and Cost efficient for a  gaming center in mall.The machine should be built 
 within 3 months with a maximum expenditure of 4000 RS.The machine should not be more than 3 kg in weight and 2 feet in height.
 
 ### List Of Functions
@@ -65,6 +65,6 @@ within 3 months with a maximum expenditure of 4000 RS.The machine should not be 
 
 ### Problem Definition Version 1.3
 
-Build a entertainment based game machine which is portable ,safe for use of children of ages 8-15 and Cost efficient for a  gaming center in mall.The machine should be built 
+Build a entertainment based game machine which is portable ,safe for use of children of ages 6-15 and Cost efficient for a  gaming center in mall.The machine should be built 
 within 3 months with a maximum expenditure of 4000 RS.The machine should not be more than 3 kg in weight and 2 feet in height. The time duration of one attempt of game must be
 30 seconds. The machine should dispense chocolates for the winners and should be activated by inserting coins.
