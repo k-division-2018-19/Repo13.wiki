@@ -63,7 +63,7 @@ within 3 months with a maximum expenditure of 4000 RS.The machine should not be 
 1. The machine should be activated by adding coins.
 
 
-### Problem Definition Version 1.2
+### Problem Definition Version 1.3
 
 Build a entertainment based game machine which is portable ,safe for use of children of ages 8-15 and Cost efficient for a  gaming center in mall.The machine should be built 
 within 3 months with a maximum expenditure of 4000 RS.The machine should not be more than 3 kg in weight and 2 feet in height. The time duration of one attempt of game must be
