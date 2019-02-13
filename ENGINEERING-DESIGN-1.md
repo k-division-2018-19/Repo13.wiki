@@ -6,14 +6,15 @@
 |2|What type of gaming machine do you want?|I suggest a claw machine|Objective|
 |3|Should the machine be portable or stationary?|The machine should be portable|Objective|
 |4|Which age group is a targeted user?| Suitable for children of age group 12 to 15|Objective|
-|5|What is the maximum budget?| Maximum expenditure should be 4000Rs |Constraint|
-|6|What should  be the maximum weight of the Gaming Machine?|   Atmost 3Kg      |Constraint|
-|7|What should be the shape of the machine?|  It should be a cuboidal  machine    |Constraint|
-|8|What is the size of the machine| The dimensions should be 2.5 x 2 x 1.5 (in feet). |Constraint|
-|9|In what time do you want the machine to be completed?|Atmost 3 months|Constraint|
-|10|What is the time duration for one attempt?| Maximum limit given for 1 attempt is 30 sec|Function|
-|11|What should activate the machine?| Input in the form of coins|Function|
-|12|What should be the prize after winning the game?|The machine should dispense chocolate after winning the game|Function   |
+|5|What should be the theme of the machine?|Nothing specific but attractive for children.|Objective|
+|6|What is the maximum budget?| Maximum expenditure should be 4000Rs |Constraint|
+|7|What should  be the maximum weight of the Gaming Machine?|   Atmost 3Kg      |Constraint|
+|8|What should be the shape of the machine?|  It should be a cuboidal  machine    |Constraint|
+|9|What is the size of the machine| The dimensions should be 2.5 x 2 x 1.5 (in feet). |Constraint|
+|10|In what time do you want the machine to be completed?|Atmost 3 months|Constraint|
+|11|What is the time duration for one attempt?| Maximum limit given for 1 attempt is 30 sec|Function|
+|12|What should activate the machine?| Input in the form of coins|Function|
+|13|What should be the prize after winning the game?|The machine should dispense chocolate after winning the game|Function   |
 
 
 
@@ -22,9 +23,9 @@
 
 ## Pair-wise Comparison Chart(PCC)
 
-|Goals| Affordability | Entertainment Based       |  Portable |Safety  |   Score       |
+|Goals| Attractive | Entertainment Based       |  Portable |Safety  |   Score       |
 |-----|--------|---------------------------|-------------|------------|----------------|
-| **Affordability** |      ****    |   0     |         0   |    0        |0|
+| **Attractive** |      ****    |   0     |         0   |    0        |0|
 |**Entertainment Based**    |   1       |    ****     |        1    |     0    |2|
 | **Portable**     |     1     |   0      |      ****   |      0     |1|
 |**Safety**|  1   |1| 1|****|3|   
@@ -37,7 +38,7 @@
 1. Entertainment based
 2. Portable
 3. Safety
-4. Cost Efficient
+4. Atractive
 
 
 
