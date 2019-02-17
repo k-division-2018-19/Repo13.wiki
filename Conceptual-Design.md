@@ -10,6 +10,7 @@ Build a entertainment based game machine which is portable ,safe for use of chil
 |3.                           |(Material) Coin           |(Material)Chocolate|
 
 ### Black Box
+![](https://user-images.githubusercontent.com/47136633/52915300-342aa900-32f8-11e9-954d-9b6eb353be5f.png)
 
 ## 2.3 Functions:
 1.Dispense chocolate after winning the game.
