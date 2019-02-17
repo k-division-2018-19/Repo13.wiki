@@ -1,1 +1,26 @@
-hmm
+## 2.1 Problem Definition 
+Build a entertainment based game machine which is portable ,safe for use of children of ages 12-15 and attractive themed for a gaming center in mall .The game should operate in single player mode and .The machine should have manual mode of transmission with a maximum expenditure of 4000 Rs. The machine should not be more than 3 kg in weight and 2.5 x 2 x 1.5 (in feet) in size. The machine should dispense chocolates for the winners and should be activated by inserting coins.The game should be controlled using joystick.
+
+## 2.2 Inputs and output of the system 
+
+|Sl No.                       |  Input                  |   Output        |
+|-----------------------------|-------------------------|-----------------|
+|1.                           |(Energy)Electrical Energy)|(Energy)Mechanical Energy|
+|2.                           |(Data)                    | (Data) displays Game result|
+|3.                           |(Material) Coin           |(Material)Chocolate|
+
+### Black Box
+
+## 2.3 Functions:
+1.Dispense chocolate after winning the game.
+
+2.Time duration for one attempt must be 30 seconds.
+
+3.The machine should be activated by adding coins.
+
+4.The game should be played using joystick.
+
+### 2.3.2 Glass Box Representation
+
+### 2.4 Marphological Chart
+
