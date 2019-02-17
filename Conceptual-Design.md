@@ -20,6 +20,7 @@ Build a entertainment based game machine which is portable ,safe for use of chil
 3.The machine should be activated by adding coins.
 
 4.The game should be played using joystick.
+![](https://user-images.githubusercontent.com/47136633/52915329-b4e9a500-32f8-11e9-83fa-a14547563ec7.png)
 
 ### 2.3.2 Glass Box Representation
 ![](https://user-images.githubusercontent.com/47136633/52915317-8075e900-32f8-11e9-8e25-f3b36ec4ae05.png)
