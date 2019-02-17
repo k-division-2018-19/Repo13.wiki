@@ -22,6 +22,7 @@ Build a entertainment based game machine which is portable ,safe for use of chil
 4.The game should be played using joystick.
 
 ### 2.3.2 Glass Box Representation
+![](https://user-images.githubusercontent.com/47136633/52915310-53c1d180-32f8-11e9-8201-601924b78eb8.png)
 
 ### 2.4 Marphological Chart
 
