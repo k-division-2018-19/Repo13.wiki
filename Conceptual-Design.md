@@ -6,7 +6,7 @@ Build a entertainment based game machine which is portable ,safe for use of chil
 |Sl No.                       |  Input                  |   Output        |
 |-----------------------------|-------------------------|-----------------|
 |1.                           |(Energy)Electrical Energy)|(Energy)Mechanical Energy|
-|2.                           |(Data) Problem                   | (Data) displays Game result|
+|2.                           |(Data) Program                   | (Data) displays Game result|
 |3.                           |(Material) Coin           |(Material)Chocolate|
 
 ### Black Box
