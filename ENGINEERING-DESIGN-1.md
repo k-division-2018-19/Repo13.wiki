@@ -16,7 +16,7 @@
 |12|What should activate the machine?| Input in the form of coins|Function|
 |13|What should be the prize after winning the game?|The machine should dispense chocolate after winning the game|Function   |
 |14|How should the machine interact|The machine should interact by displaying messages.|Function|
-|15|Should the game be multiplayer or single player|I prefer a single player game.|Function|
+|15|Should the game be multiplayer or single player|I prefer a single player game.|Objective|
 |16|How should the game be controlled?(joystick/buttons)|Joystick.|Function|
 
 
@@ -42,6 +42,7 @@
 2. Portable
 3. Safety
 4. Attractive
+5. The machine should be in single player mode.
 
 
 
@@ -64,8 +65,7 @@ Build a entertainment based game machine which is portable ,safe for use of chil
 1. Dispense chocolate after winning the game.
 2. Time duration for one attempt must be 30 seconds.
 3. The machine should be activated by adding coins.
-4. The machine should be in single player mode.
-5. The game should be played using joystick.
+4. The game should be played using joystick.
 
 
 ### Problem Definition Version 1.3
