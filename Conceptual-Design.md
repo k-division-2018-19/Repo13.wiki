@@ -25,5 +25,8 @@ Build a entertainment based game machine which is portable ,safe for use of chil
 ### 2.3.2 Glass Box Representation
 ![](https://user-images.githubusercontent.com/47136633/52915317-8075e900-32f8-11e9-8e25-f3b36ec4ae05.png)
 
-### 2.4 Marphological Chart
+### 2.4 Morphological Chart
+
+Conceptual Design:
+![](https://user-images.githubusercontent.com/47136633/52928997-725fb100-3368-11e9-8cbb-3afd682798f0.jpg)
 
