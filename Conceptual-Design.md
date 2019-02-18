@@ -29,7 +29,7 @@ Build a entertainment based game machine which is portable ,safe for use of chil
 |Functions|Mean 1|Mean 2|Mean 3|
 |---------|------|------|------|
 |Coin Authentication|Proximity sensor|IR sensor|Light sensor|
-|Time duration||||
+|Time indication|LED display|Beep sound|Analog Display|
 |Gift dispension| |||
 ### Conceptual Design:
 1.Conceptual Design
