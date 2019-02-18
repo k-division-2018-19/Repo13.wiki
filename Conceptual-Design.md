@@ -28,7 +28,15 @@ Build a entertainment based game machine which is portable ,safe for use of chil
 ### 2.4 Morphological Chart
 
 ### Conceptual Design:
-1.![](https://user-images.githubusercontent.com/47136633/52929050-af2ba800-3368-11e9-8cc5-d3135a5c51da.jpg)
-2.![](https://user-images.githubusercontent.com/47136633/52928997-725fb100-3368-11e9-8cbb-3afd682798f0.jpg)
+1.Conceptual Design
+
+![](https://user-images.githubusercontent.com/47136633/52929050-af2ba800-3368-11e9-8cc5-d3135a5c51da.jpg)
+
+2.Conceptual Design
+
+![](https://user-images.githubusercontent.com/47136633/52928997-725fb100-3368-11e9-8cbb-3afd682798f0.jpg)
+
+3.Conceptual Design
+
 ![](https://user-images.githubusercontent.com/47136633/52929255-aa1b2880-3369-11e9-858c-10e39879a9ce.png)
 
