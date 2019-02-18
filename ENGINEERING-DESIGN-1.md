@@ -70,4 +70,5 @@ Build a entertainment based game machine which is portable ,safe for use of chil
 
 ### Problem Definition Version 1.3
 
-Build a entertainment based game machine which is portable ,safe for use of children of ages 12-15 and Attractive themed for a  gaming center in mall.The machine should  have manual mode of transmission with a maximum expenditure of 4000 RS.The machine should not be more than 3 kg in weight and 2.5 x 2 x 1.5 (in feet) in size. The machine should dispense chocolates for the winners and should be activated by inserting coins.The game should operate in single player mode and should be controlled using joystick.
+
+Build a entertainment based game machine which is portable ,safe for use of children of ages 12-15 and attractive themed for a gaming center in mall .The game should operate in single player mode and .The machine should have manual mode of transmission with a maximum expenditure of 4000 Rs. The machine should not be more than 3 kg in weight and 2.5 x 2 x 1.5 (in feet) in size. The machine should dispense chocolates for the winners and should be activated by inserting coins.The game should be controlled using joystick and each attempt should be given maximum time of 30 seconds .
