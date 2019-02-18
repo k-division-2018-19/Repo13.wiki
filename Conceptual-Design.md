@@ -26,7 +26,10 @@ Build a entertainment based game machine which is portable ,safe for use of chil
 ![](https://user-images.githubusercontent.com/47136633/52915317-8075e900-32f8-11e9-8e25-f3b36ec4ae05.png)
 
 ### 2.4 Morphological Chart
-
+|Functions|Mean 1|Mean 2|Mean 3|
+|---------|------|------|------|
+|Coin Authentication|Proximity sensor|IR sensor|Light sensor|
+|
 ### Conceptual Design:
 1.Conceptual Design
 
