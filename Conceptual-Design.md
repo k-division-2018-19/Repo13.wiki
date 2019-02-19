@@ -30,7 +30,7 @@ Build a entertainment based game machine which is portable ,safe for use of chil
 |---------|------|------|------|
 |Coin Authentication|Proximity sensor|IR sensor|Light sensor|
 |Time indication|LED display|Beep sound|Analog Display|
-|Gift dispension| |||
+|Gift dispension|Dispense through pipe |Open gift box using motor||
 ### Conceptual Design:
 1.Conceptual Design
 
