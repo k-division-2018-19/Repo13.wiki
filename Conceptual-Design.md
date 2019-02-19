@@ -6,7 +6,7 @@ Build a entertainment based game machine which is portable ,safe for use of chil
 |Sl No.                       |  Input                  |   Output        |
 |-----------------------------|-------------------------|-----------------|
 |1.                           |(Energy)Electrical Energy|(Energy)Mechanical Energy|
-|2.                           |(Data) Program                   | (Data) displays Game result|
+|2.                           |(Data) --                  | (Data) displays Game result|
 |3.                           |(Material) Coin           |(Material)Chocolate|
 
 ### Black Box
@@ -30,7 +30,7 @@ Build a entertainment based game machine which is portable ,safe for use of chil
 |---------|------|------|------|
 |Coin Authentication|Proximity sensor|IR sensor|Light sensor|
 |Time indication|LED display|Beep sound|Analog Display|
-|Gift dispension|Dispense through pipe |Open gift box using motor||
+|Gift Dispension|Dispense through pipe |Open gift box using motor||
 ### Conceptual Design:
 1.Conceptual Design
 
