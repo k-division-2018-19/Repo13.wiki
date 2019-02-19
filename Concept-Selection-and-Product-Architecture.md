@@ -5,3 +5,15 @@
 |2.|Portable|6|
 |3.|safety|5|
 |4.|Attractive|2|
+
+## PUGH Chart
+|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|----------|---------|-------------|-------------|-------------|-------------|
+|Entertainment based|8|
+|Portable|6|||||
+|safety|5|||||
+|Attractive|2|||||
+|+Score||||||
+|-Score||||||
+|Total||||||
+
