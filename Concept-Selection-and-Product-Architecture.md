@@ -13,7 +13,7 @@
 |Portable|7|Datum|++|-|-|
 |safety|5|Datum|0|0|0|
 |Attractive|3|Datum|++|-|--|
-|**+Score**||0|3|9|9|
+|**+Score**||0|38|9|9|
 |**-Score**||0|0|-10|-13|
 |**Total**||0|38|-1|-4|
 
