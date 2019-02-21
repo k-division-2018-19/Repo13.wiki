@@ -41,6 +41,9 @@
 ## Glass Box Representation
 ![](https://user-images.githubusercontent.com/47136633/53195698-36646e80-363c-11e9-837d-ba5a4621c4a3.png)
 
+## Function Tree
+![](https://user-images.githubusercontent.com/47136633/53195819-84797200-363c-11e9-818a-9682c469298b.png)
+
 
 ## Identified Sub Systems List:
 |Sl.No|Sub System Name|
