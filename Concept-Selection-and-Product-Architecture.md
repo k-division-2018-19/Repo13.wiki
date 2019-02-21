@@ -53,8 +53,8 @@
 ||Sub System 2|Sub System 3|
 |-|-----------|------------|
 |**Energy Interaction**|||
-|**Data Interaction|**||
-|**Material Interaction|**||
+|**Data Interaction**|||
+|**Material Interaction**|||
 |**Spatial Interaction**|||
 
 ### Explanation:
