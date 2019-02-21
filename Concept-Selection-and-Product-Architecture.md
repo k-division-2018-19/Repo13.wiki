@@ -17,7 +17,7 @@
 |-Score||||||
 |Total||||||
 
-### Justifications
+## Justifications
 |Design Idea No.|Objective|Score|Justification|
 |---------------|---------|-----|-------------|
 |1|Entertainment based|||
@@ -40,5 +40,50 @@
 ||Portable|||
 ||safety|||
 ||Attractive|||
+
+
+
+
+## Identified Sub Systems List:
+|Sl.No|Sub System Name|
+|-----|---------------|
+|1|Activation Unit|
+|2|Time and Gameplay Unit|
+|3|Dispensing Unit|
+
+## Interaction Details
+
+### Sub System 1
+||Sub System 2|Sub System 3|
+|-|-----------|------------|
+|Energy Interaction|||
+|Data Interaction|||
+|Material Interaction|||
+|Spatial Interaction|||
+
+### Explanation:
+
+
+### Sub System 2
+||Sub System 1|Sub System 3|
+|-|-----------|------------|
+|Energy Interaction|||
+|Data Interaction|||
+|Material Interaction|||
+|Spatial Interaction|||
+
+### Explanation:
+
+
+### Sub System 3
+
+||Sub System 1|Sub System 3|
+|-|-----------|------------|
+|Energy Interaction|||
+|Data Interaction|||
+|Material Interaction|||
+|Spatial Interaction|||
+
+### Explanation:
 
 
