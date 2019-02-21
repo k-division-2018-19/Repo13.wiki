@@ -38,6 +38,8 @@
 ||Attractive|-6|The shape of the design is not as compact as of datum and has no theme.|
 
 
+## Glass Box Representation
+![](https://user-images.githubusercontent.com/47136633/53195698-36646e80-363c-11e9-837d-ba5a4621c4a3.png)
 
 
 ## Identified Sub Systems List:
