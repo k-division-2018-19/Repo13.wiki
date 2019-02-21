@@ -34,7 +34,7 @@ Build a entertainment based game machine which is portable ,safe for use of chil
 ### Conceptual Design:
 1.Conceptual Design
 
-![](https://user-images.githubusercontent.com/47136633/52929050-af2ba800-3368-11e9-8cc5-d3135a5c51da.jpg)
+![](https://user-images.githubusercontent.com/47136633/53196153-4cbefa00-363d-11e9-9fb2-0bd68bea6544.jpeg)
 
 2.Conceptual Design
 
