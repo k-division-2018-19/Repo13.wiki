@@ -49,37 +49,41 @@
 
 ## Interaction Details
 
-### Sub System 1
-||Sub System 2|Sub System 3|
+### Activation Unit
+||**Time and Gameplay Unit**|**Dispensing Unit**|
 |-|-----------|------------|
-|**Energy Interaction**|||
-|**Data Interaction**|||
-|**Material Interaction**|||
-|**Spatial Interaction**|||
+|**Energy Interaction**|0|0|
+|**Data Interaction**|1|0|
+|**Material Interaction**|0|0|
+|**Spatial Interaction**|1|0|
 
 ### Explanation:
+The activation unit authenticates the coin and gives data to the time and game-play unit to start the game(**Data Interaction**) and also switches on the motor(**Spatial Interaction**).
 
 
-### Sub System 2
-||Sub System 1|Sub System 3|
+### Time and Gameplay Unit
+||**Activation Unit**|**Dispensing Unit**|
 |-|-----------|------------|
-|**Energy Interaction**|||
-|**Data Interaction**|||
-|**Material Interaction**|||
-|**Spatial Interaction**|||
+|**Energy Interaction**|0|0|
+|**Data Interaction**|1|0|
+|**Material Interaction**|0|0|
+|**Spatial Interaction**|0|1|
 
 ### Explanation:
+ The time and game-play unit gives data to the activation unit to restart the activation process again if the game is lost(**Data Interaction**) and it also starts the dispensing motor if the game is won(**Spatial Interaction**).
 
 
-### Sub System 3
+### Dispensing Unit
 
-||Sub System 1|Sub System 3|
+||**Activation Unit**|**Time and Gameplay Unit**|
 |-|-----------|------------|
-|**Energy Interaction**|||
-|**Data Interaction**|||
-|**Material Interaction**|||
-|**Spatial Interaction**|||
+|**Energy Interaction**|0|0|
+|**Data Interaction**|1|0|
+|**Material Interaction**|0|0|
+|**Spatial Interaction**|0|0|
 
 ### Explanation:
+The dispensing unit after winning the game gives data about completion of game and to restart the activation process again(**Data Interaction**) .
+
 
 
