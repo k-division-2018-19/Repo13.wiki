@@ -52,10 +52,10 @@
 ### Sub System 1
 ||Sub System 2|Sub System 3|
 |-|-----------|------------|
-|Energy Interaction|||
-|Data Interaction|||
-|Material Interaction|||
-|Spatial Interaction|||
+|**Energy Interaction**|||
+|**Data Interaction|**||
+|**Material Interaction|**||
+|**Spatial Interaction**|||
 
 ### Explanation:
 
@@ -63,10 +63,10 @@
 ### Sub System 2
 ||Sub System 1|Sub System 3|
 |-|-----------|------------|
-|Energy Interaction|||
-|Data Interaction|||
-|Material Interaction|||
-|Spatial Interaction|||
+|**Energy Interaction**|||
+|**Data Interaction**|||
+|**Material Interaction**|||
+|**Spatial Interaction**|||
 
 ### Explanation:
 
@@ -75,10 +75,10 @@
 
 ||Sub System 1|Sub System 3|
 |-|-----------|------------|
-|Energy Interaction|||
-|Data Interaction|||
-|Material Interaction|||
-|Spatial Interaction|||
+|**Energy Interaction**|||
+|**Data Interaction**|||
+|**Material Interaction**|||
+|**Spatial Interaction**|||
 
 ### Explanation:
 
