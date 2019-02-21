@@ -9,10 +9,10 @@
 ## PUGH Chart
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|Entertainment based|8|||||
-|Portable|6|||||
-|safety|5|||||
-|Attractive|2|||||
+|Entertainment based|8|Datum||||
+|Portable|6|Datum||||
+|safety|5|Datum||||
+|Attractive|2|Datum||||
 |+Score||||||
 |-Score||||||
 |Total||||||
