@@ -17,3 +17,27 @@
 |-Score||||||
 |Total||||||
 
+### Justifications
+|Design Idea No.|Objective|Score|Justification|
+|1|Entertainment based|||
+||Portable|||
+||safety|||
+||Attractive|||
+|1|Entertainment based|||
+||Portable|||
+||safety|||
+||Attractive|||
+|1|Entertainment based|||
+||Portable|||
+||safety|||
+||Attractive|||
+|1|Entertainment based|||
+||Portable|||
+||safety|||
+||Attractive|||
+|1|Entertainment based|||
+||Portable|||
+||safety|||
+||Attractive|||
+
+
