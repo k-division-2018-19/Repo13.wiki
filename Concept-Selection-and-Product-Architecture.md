@@ -20,22 +20,22 @@
 ## Justifications
 |Design Idea No.|Objective|Score|Justification|
 |---------------|---------|-----|-------------|
-|**1**|Entertainment based|0||
-||Portable|||
-||safety|||
-||Attractive|||
-|**2**|Entertainment based|||
-||Portable|||
-||safety|||
-||Attractive|||
-|**3**|Entertainment based|||
-||Portable|||
-||safety|||
-||Attractive|||
-|**4**|Entertainment based|||
-||Portable|||
-||safety|||
-||Attractive|||
+|**1**|Entertainment based|Datum||
+||Portable|Datum||
+||safety|Datum||
+||Attractive|Datum||
+|**2**|Entertainment based|18||
+||Portable|14||
+||safety|0||
+||Attractive|6||
+|**3**|Entertainment based|9||
+||Portable|-7||
+||safety|0||
+||Attractive|-3||
+|**4**|Entertainment based|9||
+||Portable|-7||
+||safety|0||
+||Attractive|-6||
 
 
 
