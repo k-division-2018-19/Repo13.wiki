@@ -41,6 +41,9 @@ The best Selected Design is Idea 2
 
 
 ## Glass Box Representation
+![](https://user-images.githubusercontent.com/47136633/53196491-3b2a2200-363e-11e9-966f-815947df9f00.png)
+
+## Glass Box with Clustering
 ![](https://user-images.githubusercontent.com/47136633/53195698-36646e80-363c-11e9-837d-ba5a4621c4a3.png)
 
 ## Function Tree
