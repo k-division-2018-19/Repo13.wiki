@@ -16,7 +16,9 @@
 |**+Score**||0|20|0|0|
 |**-Score**||0|0|-10|-13|
 |**Total**||0|20|-10|-13|
-The best Selected Design is Idea 2
+
+*The best Selected Design is Idea 2*
+
 ![](https://user-images.githubusercontent.com/47136633/53195938-c0143c00-363c-11e9-81f4-ecc2db179403.jpeg)
 
 ## Justifications
