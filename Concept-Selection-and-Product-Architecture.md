@@ -20,7 +20,7 @@
 ## Justifications
 |Design Idea No.|Objective|Score|Justification|
 |---------------|---------|-----|-------------|
-|**1**|Entertainment based|||
+|**1**|Entertainment based|0||
 ||Portable|||
 ||safety|||
 ||Attractive|||
