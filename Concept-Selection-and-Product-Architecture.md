@@ -24,18 +24,18 @@
 ||Portable|Datum|---|
 ||safety|Datum|---|
 ||Attractive|Datum|---|
-|**2**|Entertainment based|18||
-||Portable|14||
-||safety|0||
-||Attractive|6||
-|**3**|Entertainment based|9||
-||Portable|-7||
-||safety|0||
-||Attractive|-3||
-|**4**|Entertainment based|9||
-||Portable|-7||
-||safety|0||
-||Attractive|-6||
+|**2**|Entertainment based|0|The game and entertainment same as datum.|
+||Portable|14|The design has 6 wheel movement making it more stable and better than datum which has only 4 wheel movement|
+||safety|0|The design is very safe as that of datum.|
+||Attractive|6|The design is very attractive and challenges people to play the game.|
+|**3**|Entertainment based|0|The game and entertainment is same as datum.|
+||Portable|-7|The given design is not portable unlike datum .|
+||safety|0|The design is very safe as that of datum.|
+||Attractive|-3|The Design has a normal theme.|
+|**4**|Entertainment based|0|The game and entertainment is same as datum.|
+||Portable|-7|The given design is not portable unlike datum. |
+||safety|0|The design is very safe as that of datum.|
+||Attractive|-6|The shape of the design is not as compact as of datum and has no theme.|
 
 
 
