@@ -17,9 +17,7 @@
 |**-Score**||0|0|-10|-13|
 |**Total**||0|20|-10|-13|
 
-*The best Selected Design is Idea 2*
 
-![](https://user-images.githubusercontent.com/47136633/53195938-c0143c00-363c-11e9-81f4-ecc2db179403.jpeg)
 
 ## Justifications
 |Design Idea No.|Objective|Score|Justification|
@@ -41,6 +39,11 @@
 ||safety|0|The design is very safe as that of datum.|
 ||Attractive|-6|The shape of the design is not as compact as of datum and has no theme.|
 
+**The best Selected Design is Idea 2**
+
+
+![](https://user-images.githubusercontent.com/47136633/53195938-c0143c00-363c-11e9-81f4-ecc2db179403.jpeg)
+
 
 ## Glass Box Representation
 ![](https://user-images.githubusercontent.com/47136633/53196491-3b2a2200-363e-11e9-966f-815947df9f00.png)
@@ -48,7 +51,7 @@
 ## Glass Box with Clustering
 ![](https://user-images.githubusercontent.com/47136633/53195698-36646e80-363c-11e9-837d-ba5a4621c4a3.png)
 
-## Function Tree
+## Function Tree vs Component Hierarchy
 ![](https://user-images.githubusercontent.com/47136633/53195819-84797200-363c-11e9-818a-9682c469298b.png)
 
 
