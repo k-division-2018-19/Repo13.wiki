@@ -23,6 +23,8 @@
 
 ![dispense flowchart](https://user-images.githubusercontent.com/47136633/54545024-cfca3a80-49c6-11e9-85aa-d689bbafd1a4.png)
 ## 4.3-D Model
+![Screenshot (29)](https://user-images.githubusercontent.com/47136633/54548177-57b34300-49cd-11e9-9844-34b9ce6e63ab.png)
+
 # Integrated Gaming machine
 ## 1.Circuit
 
