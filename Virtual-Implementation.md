@@ -3,7 +3,7 @@
 ![authenticate circuit](https://user-images.githubusercontent.com/47136633/54544789-529ec580-49c6-11e9-917c-73733757edb4.png)
 ## 2.Bill of Materials
 
-![authentication](https://user-images.githubusercontent.com/47136960/54589523-e1a1f100-4a4b-11e9-8d4e-444280898de2.png)
+
 
 ## 3.Flowchart
 
