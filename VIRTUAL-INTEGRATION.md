@@ -13,7 +13,8 @@
 
 ## 3.Flowchart
 
-![total flowchart](https://user-images.githubusercontent.com/47136633/54545044-dc4e9300-49c6-11e9-85a4-fa047c72cedc.png)
+
+![full flow chart](https://user-images.githubusercontent.com/47136633/57280648-cb68f680-70c6-11e9-8054-b57565e100fe.png)
 ## 4.3-D Model
 
 
