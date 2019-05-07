@@ -6,7 +6,7 @@ High density foam was used to make a container which took input as coins.
 ##  INTERACTION AND ASPECT DETAILS
 This subsystem initiates the activation of game .Whenever IR sensor detects the coin there is data interaction which makes the DC motor to rotate and the game starts.
 ## PROGRAM
-`#include <Servo.h>`
+`#include <Servo.h>
 Servo myservo;
 int pos=0;
 char data=0;
@@ -52,4 +52,4 @@ int ir_state=digitalRead(12);
        
    
     
-}
+}``
