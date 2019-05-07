@@ -21,7 +21,10 @@
 
 ## 3.Flowchart
 
-![gameplay flowchart](https://user-images.githubusercontent.com/47136633/54544984-b4f7c600-49c6-11e9-80d4-d9ebb0311d96.png)
+
+![gameplay flow chart](https://user-images.githubusercontent.com/47136633/57279068-b049b700-70c5-11e9-8d38-1b282f8f9425.png)
+
+
 # Dispensing Unit
 ## 1.Circuit
 
