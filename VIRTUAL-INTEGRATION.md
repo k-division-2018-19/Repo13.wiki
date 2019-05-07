@@ -6,7 +6,7 @@
 
 ## 2.Bill of Materials
 
-![Screenshot (5)](https://user-images.githubusercontent.com/47136960/54589577-00a08300-4a4c-11e9-8071-3a9ceed979b1.png)
+
 
 ## 3.Flowchart
 
