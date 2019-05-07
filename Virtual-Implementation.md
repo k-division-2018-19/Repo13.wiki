@@ -10,6 +10,7 @@
 ![authenticate flowchart](https://user-images.githubusercontent.com/47136633/54544943-a27d8c80-49c6-11e9-9bab-db6de429cc86.png)
 # Time and Game-play Unit
 ## 1.Circuit
+![Screenshot (45)](https://user-images.githubusercontent.com/47136633/57274240-44148680-70b8-11e9-87ae-240ef1ec4e4b.png)
 
 ## 2.Bill of Materials
 
