@@ -1,1 +1,2 @@
-abc
+Build a entertainment based game machine ,safe for use of children of ages 12-15 and attractive themed for a gaming center in mall .The game should operate in single player mode and .The machine should have manual mode of transmission with a maximum expenditure of 4000 Rs. The machine should not be more than 3 kg in weight and 2.5 x 2 x 1.5 (in feet) in size. The machine should dispense chocolates for the winners and should be activated by inserting coins.The game should be controlled using bluetooth .
+
