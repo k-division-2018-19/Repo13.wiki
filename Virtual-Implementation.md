@@ -15,6 +15,9 @@
 
 ## 2.Bill of Materials
 
+![unit2](https://user-images.githubusercontent.com/47136960/57276662-e126ed80-70bf-11e9-85df-a0da762b1298.png)
+
+
 
 ## 3.Flowchart
 
