@@ -15,7 +15,7 @@
 
 ## 2.Bill of Materials
 
-![time and gameplay](https://user-images.githubusercontent.com/47136960/54589549-f3839400-4a4b-11e9-9df0-a552f0b7f938.png)
+
 ## 3.Flowchart
 
 ![gameplay flowchart](https://user-images.githubusercontent.com/47136633/54544984-b4f7c600-49c6-11e9-80d4-d9ebb0311d96.png)
