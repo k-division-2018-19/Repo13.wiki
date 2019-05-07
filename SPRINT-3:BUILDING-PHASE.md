@@ -9,19 +9,19 @@ This subsystem dispenses chocolates if the game is won .Whenever game is won the
 `if(data=='6')//high`
          {
           
-          digitalWrite(5,HIGH);
+          digitalWrite(5,HIGH);``
          for (pos = 0; pos <= 180; pos += 1) 
          { // goes from 0 degrees to 180 degrees
     // in steps of 1 degree
     myservo.write(pos);              // tell servo to go to position in variable 'pos'
     delay(15);                       // waits 15ms for the servo to reach the position
   }
-  for (pos = 180; pos >= 0; pos -= 1) { // goes from 180 degrees to 0 degrees
-    myservo.write(pos);              // tell servo to go to position in variable 'pos'
-    delay(15);                       // waits 15ms for the servo to reach the position
-  }
-         }
-         else if(data=='4')
+  `for (pos = 180; pos >= 0; pos -= 1) { // goes from 180 degrees to 0 degrees`
+    `myservo.write(pos);              // tell servo to go to position in variable 'pos'`
+    `delay(15);                       // waits 15ms for the servo to reach the position`
+  `}`
+         `}`
+         `else if(data=='4')`
          {
           
          digitalWrite(6,HIGH);
