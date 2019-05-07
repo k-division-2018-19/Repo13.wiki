@@ -27,6 +27,7 @@
 
 ![dispense circuit](https://user-images.githubusercontent.com/47136633/54545012-c771ff80-49c6-11e9-93ae-c7f870295f4b.png)
 ## 2.Bill of Materials
+![unit3](https://user-images.githubusercontent.com/47136960/57276799-41b62a80-70c0-11e9-8baa-26c6f40da84a.png)
 
 
 ## 3.Flowchart
