@@ -2,6 +2,7 @@
 # Integrated Gaming machine
 ## 1.Circuit
 
+![Screenshot (47)](https://user-images.githubusercontent.com/47136633/57274363-a79eb400-70b8-11e9-90b3-40645b2c1767.png)
 
 ## 2.Bill of Materials
 
