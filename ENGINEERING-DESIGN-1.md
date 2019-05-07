@@ -39,7 +39,6 @@
 ### List Of Objectives
 
 1. Entertainment based
-2. Portable
 3. Safety
 4. Attractive
 5. The machine should be in single player mode.
@@ -65,7 +64,7 @@ Build a entertainment based game machine which is portable ,safe for use of chil
 1. Dispense chocolate after winning the game.
 2. Time duration for one attempt must be 30 seconds.
 3. The machine should be activated by adding coins.
-4. The game should be played using joystick.
+4. The game should be played using bluetooth app.
 
 
 ### Problem Definition Version 1.3
