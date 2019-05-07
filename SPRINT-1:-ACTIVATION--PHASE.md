@@ -28,16 +28,16 @@ This subsystem initiates the activation of game .Whenever IR sensor detects the 
   
   
 
-}
-void loop()
-{
-  int done=1;
-  while(done)
-  {
+`}`
+`void loop()`
+`{`
+  `int done=1;`
+  `while(done)`
+  `{`
 
-int ir_state=digitalRead(12);
-  Serial.println(ir_state);
-  if(ir_state==LOW)
+`int ir_state=digitalRead(12);`
+  `Serial.println(ir_state);`
+  `if(ir_state==LOW)`
   {
    
       while(data!='2')//stop
