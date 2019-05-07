@@ -21,9 +21,9 @@ This subsystem initiates the activation of game .Whenever IR sensor detects the 
 `  pinMode(10,OUTPUT);`
   `pinMode(11,OUTPUT);`
  ` pinMode(buzzer,OUTPUT);`
-  `pinMode(7,OUTPUT);`//YELLOW
-  `pinMode(6,OUTPUT);`//RED
-  `pinMode(5,OUTPUT);`//GREEN
+  `pinMode(7,OUTPUT);//YELLOW`
+  `pinMode(6,OUTPUT);//RED`
+  `pinMode(5,OUTPUT);//GREEN`
   
   
   
