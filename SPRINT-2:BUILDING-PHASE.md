@@ -6,16 +6,16 @@ Acrylic sheet,  alluminium  rod and photo paper was used to make the split flap 
 ##  INTERACTION AND ASPECT DETAILS
 This subsystem initiates the game  and asks input using bluetooth .If the right answer is given the blue led glows and there is spatial interaction  to the servo motor which dispenses chocolate else the buzzer goes on and red led goes on  .
 ## PROGRAM
-`data=Serial.read();
-if(data=='3')//even
-{
-while(data=='3')
-        { 
-          digitalWrite(7,HIGH);
-          tone(buzzer, 1000); // Send 1KHz sound signal...
-         delay(1000);        // ...for 1 sec
-         noTone(buzzer);     // Stop sound...
-         delay(1000);        // ...for 1sec
+`data=Serial.read();`
+`if(data=='3')//even`
+`{`
+`while(data=='3')`
+        `{ `
+          `digitalWrite(7,HIGH);`
+          `tone(buzzer, 1000); // Send 1KHz sound signal...`
+         `delay(1000);        // ...for 1 sec`
+         `noTone(buzzer);     // Stop sound...`
+        ` delay(1000);        // ...for 1sec`
          
          data=Serial.read();
          }
