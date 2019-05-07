@@ -22,7 +22,7 @@
 ## 3.Flowchart
 
 
-![gameplay flow chart](https://user-images.githubusercontent.com/47136633/57279068-b049b700-70c5-11e9-8d38-1b282f8f9425.png)
+![gameplay flow chart](https://user-images.githubusercontent.com/47136633/57280596-c4da7f00-70c6-11e9-92a6-5a21f54fd49c.png)
 
 
 # Dispensing Unit
