@@ -54,3 +54,6 @@ This subsystem initiates the activation of game .Whenever IR sensor detects the 
     
 }
 ## IMAGE
+![p1](https://user-images.githubusercontent.com/47136960/57348447-b5653f80-7173-11e9-8e20-1205df132d7e.jpg)
+
+
