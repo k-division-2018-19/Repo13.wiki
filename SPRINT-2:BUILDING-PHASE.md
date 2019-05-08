@@ -1,4 +1,4 @@
-##  SUB SYSTEM NAME
+## ##  SUB SYSTEM NAME
 ### GAMEPLAY UNIT
 
 ##  FABRICATION PLAN
@@ -76,3 +76,5 @@ else if(data=='5')//odd
          `}`
 
           digitalWrite(7,LOW);`
+## IMAGE
+![p2](https://user-images.githubusercontent.com/47136960/57348451-b9915d00-7173-11e9-94c3-1d376316e397.jpg)
